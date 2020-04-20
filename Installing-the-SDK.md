@@ -24,5 +24,5 @@ dependencies {
 After resolving dependencies add following line to your Application
 
 ```
-     Xennio.configure(this, "XENN_SDK_KEY");
+Xennio.configure(this, "XENN_SDK_KEY");
 ```
