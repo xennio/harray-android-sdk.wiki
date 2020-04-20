@@ -16,8 +16,8 @@ customParameters.put("currency", "USD");
 
 Xennio.eventing().pageView("PAGE_NAME_GOES_HERE", customParameters);
 ```
- 
-- Any kind of parameter can be added to payload. It is suggested that not provide static values or lookup values which will cause exceeding data size and plans.
+
+- Before sending custom parameters, it is suggested that creating a documentation for custom parameters like below.
 
 | EventName     | Optional| Type  |
 | ------------- |:-------:|------:|
@@ -25,4 +25,8 @@ Xennio.eventing().pageView("PAGE_NAME_GOES_HERE", customParameters);
 | id            | true    |Any    |
 | entityName    | true    |Any    |
 | price         | true    |Double |
-| currency      | true    |String |
+| currency      | true    |String | 
+
+> Any kind of parameter can be added to payload. It is suggested that not provide static values or lookup values which will cause exceeding data size and plans.
+
+
