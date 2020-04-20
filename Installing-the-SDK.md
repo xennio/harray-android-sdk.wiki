@@ -11,7 +11,13 @@ repositories {
 
 ```
 dependencies {
-    implementation group: 'io.xenn', name: 'android-sdk', version: '2.5'
+    implementation group: 'io.xenn', name: 'android-sdk', version: '2.6'
 }
 ```
 > Check latest version of SDK from [here](https://mvnrepository.com/artifact/io.xenn/android-sdk)
+
+### 3. After resolving dependencies add following line to your Application
+
+```
+Xennio.configure(this, "XENN_SDK_KEY");
+```
